@@ -7,21 +7,28 @@ import java.util.Set;
 import se.yrgo.domain.Action;
 
 public class DiaryManagementServiceMockImpl implements DiaryManagementService {
-	
+
 	private Set<Action>allActions= new HashSet<Action>();
 
 	@Override
 	public void recordAction(Action action) {
-		// TODO Auto-generated method stub
-
+        allActions.add(action);
 	}
 
-	//Hint: 
+	//Hint:
 	//Create a list<Action>
-	//In the for each loop going through the list use this condition: "if(action.getOwningUser().equals(requiredUser) && !action.isComplete())" to add a new action to the list. 
+	//In the for each loop going through the list use this condition:
+    // "if(action.getOwningUser().equals(requiredUser) && !action.isComplete())"
+    // to add a new action to the list.
 	public List<Action> getAllIncompleteActions(String requiredUser) {
-		// TODO Auto-generated method stub
-		return null;
+		List <Action> listOfActions = new ArrayList();
+
+        for (Action action : listOfActions){
+            if(action.getOwningUser().equals(requiredUser) && !action.isComplete()){
+                listOfActions.add(action);
+            }
+        }
+		return listOfActions;
 	}
 
 }
