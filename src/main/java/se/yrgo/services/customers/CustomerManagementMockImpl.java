@@ -38,7 +38,7 @@ public class CustomerManagementMockImpl implements CustomerManagementService {
         Customer customer = customerMap.get(customerId);
 
         if (customer == null) {
-            throw new CustomerNotFoundException;
+            throw new CustomerNotFoundException();
         }
 
         return customer;
