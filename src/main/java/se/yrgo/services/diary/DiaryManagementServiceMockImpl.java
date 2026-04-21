@@ -3,6 +3,7 @@ package se.yrgo.services.diary;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.ArrayList;
 
 import se.yrgo.domain.Action;
 
@@ -23,7 +24,7 @@ public class DiaryManagementServiceMockImpl implements DiaryManagementService {
 	public List<Action> getAllIncompleteActions(String requiredUser) {
 		List <Action> listOfActions = new ArrayList();
 
-        for (Action action : listOfActions){
+        for (Action action : allActions){
             if(action.getOwningUser().equals(requiredUser) && !action.isComplete()){
                 listOfActions.add(action);
             }

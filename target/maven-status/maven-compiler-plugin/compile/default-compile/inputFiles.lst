@@ -2,6 +2,7 @@
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/dataaccess/ActionDao.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/dataaccess/ActionDaoJdbcImpl.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/dataaccess/CustomerDao.java
+/mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/dataaccess/CustomerDaoJdbcTemplateImpl.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/dataaccess/RecordNotFoundException.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/domain/Action.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/domain/Call.java
@@ -10,6 +11,7 @@
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/calls/CallHandlingServiceImpl.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/customers/CustomerManagementMockImpl.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/customers/CustomerManagementService.java
+/mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/customers/CustomerManagementServiceProductionImpl.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/customers/CustomerNotFoundException.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/diary/DiaryManagementService.java
 /mnt/c/users/gusta/OneDrive/Dokument/BackendProgrammering/CRMSystem/src/main/java/se/yrgo/services/diary/DiaryManagementServiceMockImpl.java

@@ -5,6 +5,9 @@ import java.util.Collection;
 import se.yrgo.domain.Action;
 import se.yrgo.domain.Call;
 import se.yrgo.services.customers.CustomerNotFoundException;
+import se.yrgo.services.customers.CustomerManagementService;
+import se.yrgo.services.diary.DiaryManagementService;
+import java.util.ArrayList;
 
 public class CallHandlingServiceImpl implements CallHandlingService {
 
