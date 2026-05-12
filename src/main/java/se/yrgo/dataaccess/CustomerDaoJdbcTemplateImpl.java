@@ -8,9 +8,11 @@ import java.util.List;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;
 
+import org.springframework.stereotype.Repository;
 import se.yrgo.domain.Call;
 import se.yrgo.domain.Customer;
 
+@Repository
 public class CustomerDaoJdbcTemplateImpl implements CustomerDao {
     private static final String INSERT_CUSTOMER_SQL = "INSERT INTO CUSTOMER (ID, NAME, NOTES) VALUES (?,?,?)";
     private static final String GET_ALL_CUSTOMERS_SQL = "SELECT * FROM CUSTOMER";

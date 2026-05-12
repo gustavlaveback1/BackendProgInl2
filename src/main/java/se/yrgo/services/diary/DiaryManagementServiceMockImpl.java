@@ -5,9 +5,11 @@ import java.util.List;
 import java.util.Set;
 import java.util.ArrayList;
 
+import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import se.yrgo.domain.Action;
 
+@Service
 @Transactional
 public class DiaryManagementServiceMockImpl implements DiaryManagementService {
 
@@ -24,7 +26,7 @@ public class DiaryManagementServiceMockImpl implements DiaryManagementService {
     // "if(action.getOwningUser().equals(requiredUser) && !action.isComplete())"
     // to add a new action to the list.
     public List<Action> getAllIncompleteActions(String requiredUser) {
-        List<Action> listOfActions = new ArrayList();
+        List<Action> listOfActions = new ArrayList<>();
 
         for (Action action : allActions) {
             if (action.getOwningUser().equals(requiredUser) && !action.isComplete()) {
