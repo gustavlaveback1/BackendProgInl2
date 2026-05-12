@@ -1,5 +1,6 @@
 package se.yrgo.services.customers;
 
+import org.springframework.transaction.annotation.Transactional;
 import se.yrgo.dataaccess.CustomerDao;
 import se.yrgo.dataaccess.RecordNotFoundException;
 import se.yrgo.domain.Customer;
@@ -7,6 +8,7 @@ import se.yrgo.domain.Call;
 
 import java.util.List;
 
+@Transactional
 public class CustomerManagementServiceProductionImpl implements CustomerManagementService {
 
     private final CustomerDao dao;

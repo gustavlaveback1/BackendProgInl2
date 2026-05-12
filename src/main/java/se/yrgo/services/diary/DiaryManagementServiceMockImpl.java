@@ -5,31 +5,33 @@ import java.util.List;
 import java.util.Set;
 import java.util.ArrayList;
 
+import org.springframework.transaction.annotation.Transactional;
 import se.yrgo.domain.Action;
 
+@Transactional
 public class DiaryManagementServiceMockImpl implements DiaryManagementService {
 
-	private Set<Action>allActions= new HashSet<Action>();
+    private Set<Action> allActions = new HashSet<Action>();
 
-	@Override
-	public void recordAction(Action action) {
+    @Override
+    public void recordAction(Action action) {
         allActions.add(action);
-	}
+    }
 
-	//Hint:
-	//Create a list<Action>
-	//In the for each loop going through the list use this condition:
+    //Hint:
+    //Create a list<Action>
+    //In the for each loop going through the list use this condition:
     // "if(action.getOwningUser().equals(requiredUser) && !action.isComplete())"
     // to add a new action to the list.
-	public List<Action> getAllIncompleteActions(String requiredUser) {
-		List <Action> listOfActions = new ArrayList();
+    public List<Action> getAllIncompleteActions(String requiredUser) {
+        List<Action> listOfActions = new ArrayList();
 
-        for (Action action : allActions){
-            if(action.getOwningUser().equals(requiredUser) && !action.isComplete()){
+        for (Action action : allActions) {
+            if (action.getOwningUser().equals(requiredUser) && !action.isComplete()) {
                 listOfActions.add(action);
             }
         }
-		return listOfActions;
-	}
+        return listOfActions;
+    }
 
 }
